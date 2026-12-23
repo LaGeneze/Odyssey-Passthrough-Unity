@@ -2,6 +2,8 @@
 
 See the real room, and use your bare hands, in a **Samsung Odyssey** (Windows Mixed Reality) headset inside Unity. It only uses the headset's two tracking cameras.
 
+> A small side project, made for fun. It is an experiment, not a finished product.
+
 ![Headset view: the real desk seen through the cameras, with virtual objects and hand tracking on top](Media/headset-demo.gif)
 
 [Full video, 20 seconds (MP4)](Media/headset-demo.mp4)
